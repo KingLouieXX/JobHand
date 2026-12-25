@@ -1,0 +1,6 @@
+pandas>=2.0
+odfpy>=1.4
+python-docx>=1.1
+pypdf>=4.0
+requests>=2.31
+playwright>=1.44   # only needed for the browser helper (then run: playwright install chromium)
